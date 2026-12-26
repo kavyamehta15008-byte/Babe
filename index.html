@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ek Haseen Silsila ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+  <div class="ambient" id="ambient"></div>
+  <div class="petal-layer" id="petalLayer"></div>
+
+  <!-- PAGE 1 -->
+  <main id="letterPage" class="page first-page">
+    <div class="hero">
+      <div class="tiny-label">A little world made with love</div>
+      <h1>Ek Haseen Silsila</h1>
+      <p class="hero-subtitle">Some stories deserve to be felt again. ❤️</p>
+      <div class="hero-decoration">✦ &nbsp; 🐼 &nbsp; ✦</div>
+    </div>
+
+    <p id="openHint" class="open-hint">
+  ♡ Tap the envelope to open your letter ♡
+</p>
+
+<div class="envelope-area" id="envelopeArea">
+  <div class="envelope-shadow"></div>
+  <div class="envelope" id="envelope">
+    <div class="envelope-back"></div>
+    <div class="letter-inside">💌</div>
+    <div class="envelope-front"></div>
+    <div class="envelope-flap"></div>
+    <div class="envelope-seal">♥</div>
+  </div>
+</div>
+
+    <section id="letterCard" class="letter-card">
+      <div class="letter-top">✿ &nbsp; A letter for you &nbsp; ✿</div>
+      <h2>For My Kuchu Puchu ❤️</h2>
+      <div id="letterText"></div>
+      <div id="surprisePanda" class="hidden">🐼💗🐼</div>
+      <button id="continueBtn" class="primary-btn hidden">
+        Let's go back to our story <span>→</span>
+      </button>
+    </section>
+  </main>
+
+  <!-- PAGE 2 -->
+  <main id="journeyPage" class="page journey-page hidden">
+    <header class="page-heading">
+      <div class="tiny-label">Chapter two · Our little universe</div>
+      <h1>Our Beautiful Memories</h1>
+      <p>Every picture holds a little piece of our story. 🥹</p>
+    </header>
+
+    <section class="timeline-section">
+      <h2 class="script-heading">A journey through time</h2>
+      <p class="muted">Choose a glowing heart to revisit a memory.</p>
+      <div id="roadmap" class="roadmap"></div>
+    </section>
+
+    <section class="memory-card" id="memoryViewer">
+      <div class="memory-topline">
+        <span id="memoryDate"></span>
+        <span id="memoryCounter"></span>
+      </div>
+      <h2 id="memoryTitle"></h2>
+      <div id="memoryGallery" class="gallery"></div>
+      <p id="memoryNote" class="memory-note"></p>
+
+      <div class="navigation">
+        <button id="previousBtn" class="secondary-btn">← Previous</button>
+        <span class="chapter-label">A little piece of us</span>
+        <button id="nextBtn" class="secondary-btn">Next →</button>
+      </div>
+    </section>
+
+    <section class="collection-section">
+      <div class="tiny-label">Beyond the timeline</div>
+      <h2 class="script-heading">Our Little Extra Chapters 🌷</h2>
+
+      <article class="collection-card">
+        <h3>My Radha Rani of My Life 🌷</h3>
+        <div class="collection-gallery single">
+          <img src="assets/radha-rani.jpg" alt="Radha Rani memory" loading="lazy">
+        </div>
+        <p>A little corner dedicated to you, my Radha Rani. Some feelings are too special to fit into words. ❤️</p>
+      </article>
+
+      <article class="collection-card">
+        <h3>Our Funny Little World 😂</h3>
+        <div class="collection-gallery">
+          <img src="assets/funny-art-1.jpg" alt="Funny memory" loading="lazy">
+          <img src="assets/funny-art-2.jpg" alt="Funny memory" loading="lazy">
+          <img src="assets/funny-art-3.jpg" alt="Funny memory" loading="lazy">
+        </div>
+        <p>The silly faces, funny edits, random jokes and all those moments when we couldn't stop laughing. 😂❤️</p>
+      </article>
+
+      <article class="collection-card">
+        <h3>Our Little World – Happy Memories 💗</h3>
+        <div class="collection-gallery">
+          <img src="assets/happy-1.jpg" alt="Happy memory" loading="lazy">
+          <img src="assets/happy-2.jpg" alt="Happy memory" loading="lazy">
+          <img src="assets/happy-3.jpg" alt="Happy memory" loading="lazy">
+          <img src="assets/happy-4.jpg" alt="Happy memory" loading="lazy">
+          <img src="assets/happy-5.jpg" alt="Happy memory" loading="lazy">
+          <img src="assets/happy-6.jpg" alt="Happy memory" loading="lazy">
+          <img src="assets/happy-7.jpg" alt="Happy memory" loading="lazy">
+          <img src="assets/happy-8.jpg" alt="Happy memory" loading="lazy">
+          <img src="assets/happy-9.jpg" alt="Happy memory" loading="lazy">
+          <img src="assets/happy-10.jpg" alt="Happy memory" loading="lazy">
+        </div>
+        <p>A collection of the love, care, laughter and little moments that made our world beautiful. 🥹💗</p>
+      </article>
+    </section>
+
+    <div class="journey-ending">
+      <div class="ending-hearts">♡ &nbsp; ♥ &nbsp; ♡</div>
+      <h2 class="script-heading">And there's something more...</h2>
+      <p>Something I wanted you to read from my heart.</p>
+      <button id="finalPageBtn" class="primary-btn">Read my final letter 💌</button>
+    </div>
+  </main>
+
+  <!-- PAGE 3 -->
+  <main id="finalPage" class="page final-page hidden">
+    <section id="finalPopup" class="final-popup">
+      <div class="popup-stars">✦　♡　✦</div>
+      <div class="popup-pandas">🐼 💗 🐼</div>
+      <div class="tiny-label">One more little thing</div>
+      <h1>Wait, Kuchu Puchu...</h1>
+      <p>Take a deep breath. Read this whenever you're ready.</p>
+      <p class="popup-small">And if tears come, I hope they are gentle ones. 🥹</p>
+      <button id="openFinalBtn" class="primary-btn">Open your letter ❤️</button>
+    </section>
+
+    <article id="finalLetter" class="final-letter hidden">
+      <div class="reading-status">
+        <div class="progress-track">
+          <div id="readingProgress" class="progress-fill"></div>
+        </div>
+        <span id="readingLabel">A message from my heart · 0%</span>
+      </div>
+
+      <header class="final-heading">
+        <div class="tiny-label">Chapter three · From my heart to yours</div>
+        <h1>Hey, my girl... ❤️</h1>
+        <p>Some things are easier to write than to say.</p>
+      </header>
+
+      <div id="finalMessage" class="final-message"></div>
+
+      <div class="final-ending">
+        <div class="ending-hearts">♡　♥　♡</div>
+        <h2>Some stories stay special. ❤️</h2>
+        <p>Thank you for being a part of mine.</p>
+        <div class="final-panda">🐼💗🐼</div>
+        <button id="backBtn" class="secondary-btn">← Back to our memories</button>
+      </div>
+    </article>
+  </main>
+
+  <!-- IMAGE LIGHTBOX -->
+  <div id="lightbox" class="lightbox">
+    <button id="closeLightbox" aria-label="Close image">×</button>
+    <img id="lightboxImage" src="" alt="Memory enlarged">
+  </div>
+</body>
+</html
